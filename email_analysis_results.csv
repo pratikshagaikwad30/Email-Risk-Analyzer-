@@ -1,0 +1,81 @@
+MessageID,RiskScore,RiskLevel,Findings
+MSG-0001,80,High,SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain; Email contains an attachment
+MSG-0002,50,Medium,DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0003,62,High,SPF authentication concern; Urgent or threatening subject; Suspicious link domain; Email contains an attachment
+MSG-0004,70,High,SPF authentication failed; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0005,85,High,Sender and Reply-To domain mismatch; SPF authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0006,70,High,SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0007,62,High,SPF authentication concern; Urgent or threatening subject; Suspicious link domain; Email contains an attachment
+MSG-0008,77,High,Sender and Reply-To domain mismatch; SPF authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0009,50,Medium,DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0010,70,High,SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0011,80,High,SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain; Email contains an attachment
+MSG-0012,87,High,Sender and Reply-To domain mismatch; SPF authentication concern; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0013,58,Medium,DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0014,58,Medium,DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0015,60,High,SPF authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0016,50,Medium,DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0017,58,Medium,DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0018,52,Medium,SPF authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0019,80,High,SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain; Email contains an attachment
+MSG-0020,95,High,Sender and Reply-To domain mismatch; SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0021,70,High,SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0022,77,High,Sender and Reply-To domain mismatch; SPF authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0023,70,High,SPF authentication failed; Urgent or threatening subject; Suspicious link domain; Email contains an attachment
+MSG-0024,62,High,SPF authentication concern; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0025,87,High,Sender and Reply-To domain mismatch; SPF authentication concern; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0026,62,High,SPF authentication concern; Urgent or threatening subject; Suspicious link domain; Email contains an attachment
+MSG-0027,70,High,SPF authentication failed; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0028,0,Low,
+MSG-0029,0,Low,
+MSG-0030,78,High,SPF authentication failed; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0031,87,High,Sender and Reply-To domain mismatch; SPF authentication concern; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0032,40,Medium,Urgent or threatening subject; Suspicious link domain
+MSG-0033,40,Medium,Urgent or threatening subject; Suspicious link domain
+MSG-0034,40,Medium,Urgent or threatening subject; Suspicious link domain
+MSG-0035,70,High,SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0036,70,High,SPF authentication failed; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0037,80,High,SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain; Email contains an attachment
+MSG-0038,95,High,Sender and Reply-To domain mismatch; SPF authentication failed; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0039,0,Low,
+MSG-0040,62,High,SPF authentication concern; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0041,50,Medium,DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0042,95,High,Sender and Reply-To domain mismatch; SPF authentication failed; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0043,70,High,SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0044,80,High,SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain; Email contains an attachment
+MSG-0045,80,High,SPF authentication failed; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain; Email contains an attachment
+MSG-0046,62,High,SPF authentication concern; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0047,62,High,SPF authentication concern; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0048,0,Low,
+MSG-0049,87,High,Sender and Reply-To domain mismatch; SPF authentication concern; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0050,62,High,SPF authentication concern; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0051,78,High,SPF authentication failed; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0052,80,High,SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain; Email contains an attachment
+MSG-0053,40,Medium,Urgent or threatening subject; Suspicious link domain
+MSG-0054,87,High,Sender and Reply-To domain mismatch; SPF authentication concern; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0055,87,High,Sender and Reply-To domain mismatch; SPF authentication concern; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0056,78,High,SPF authentication failed; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0057,95,High,Sender and Reply-To domain mismatch; SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0058,78,High,SPF authentication failed; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0059,62,High,SPF authentication concern; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0060,60,High,SPF authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0061,62,High,SPF authentication concern; Urgent or threatening subject; Suspicious link domain; Email contains an attachment
+MSG-0062,80,High,SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain; Email contains an attachment
+MSG-0063,60,High,SPF authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0064,85,High,Sender and Reply-To domain mismatch; SPF authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0065,52,Medium,SPF authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0066,0,Low,
+MSG-0067,70,High,SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0068,87,High,Sender and Reply-To domain mismatch; SPF authentication concern; DKIM authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0069,40,Medium,Urgent or threatening subject; Suspicious link domain
+MSG-0070,52,Medium,SPF authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0071,52,Medium,SPF authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0072,52,Medium,SPF authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0073,70,High,SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0074,77,High,Sender and Reply-To domain mismatch; SPF authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0075,0,Low,
+MSG-0076,0,Low,
+MSG-0077,52,Medium,SPF authentication concern; Urgent or threatening subject; Suspicious link domain
+MSG-0078,0,Low,
+MSG-0079,95,High,Sender and Reply-To domain mismatch; SPF authentication concern; DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
+MSG-0080,58,Medium,DKIM authentication failed; Urgent or threatening subject; Suspicious link domain
